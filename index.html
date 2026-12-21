@@ -4,7 +4,7 @@
 <meta name="description" content="STM32 firmware, connected sensors and Python test automation. Explore Krishna Kapoor’s projects, résumé and freelance engineering services.">
 <link rel="canonical" href="https://krishnakapoor29.github.io/"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head>
 <body id="top"><header><nav><a class="brand" href="#top"><img src="icon.svg" alt="" width="34" height="34">Krishna Kapoor</a>
-<div class="nav"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#services">Services</a></div><a class="dark" href="#contact">Get in touch ↗</a></nav></header>
+<div class="nav"><a href="#projects">Projects</a><a href="#embedded-projects">Embedded Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#services">Services</a></div><a class="dark" href="#contact">Get in touch ↗</a></nav></header>
 <main><div class="hero wrap"><div><small class="available">Open to roles &amp; freelance work</small>
 <h1>Krishna<br>Kapoor<span>.</span></h1><h2>Embedded Systems Engineer</h2>
 <p>I build STM32 firmware, connect sensors to MQTT and write Python tools to find faults in hardware data.</p>
@@ -19,14 +19,226 @@
 <article data-type="Automation"><small>06 &nbsp; / &nbsp; Python · Documentation</small><h3><a href="https://github.com/KrishnaKapoor29/embedded-validation-handbook">Validation handbook ↗</a></h3><p>Trace firmware requirements to bench procedures and executable checks. A missing test phase fails the run even when every recorded value is valid.</p><div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-validation-handbook">Source code</a><a href="https://github.com/KrishnaKapoor29/embedded-validation-handbook/blob/main/docs/acceptance.md">Acceptance procedure</a></div></article></div>
 <p class="note">These projects use synthetic captures, host tests and firmware builds. The MQTT test runs against a local broker in CI. Physical board validation is pending.</p>
 <a class="under" href="https://github.com/KrishnaKapoor29?tab=repositories">All GitHub repositories ↗</a></div></section>
-<section id="skills"><div class="wrap split"><div><small>02 &nbsp; / &nbsp; Toolkit</small><h2>Technical skills<span>.</span></h2></div><div>
+<section id="embedded-projects" aria-labelledby="embedded-title">
+<div class="wrap">
+<small>02 &nbsp; / &nbsp; STM32 learning series</small>
+<h2 id="embedded-title">Embedded Projects<span>.</span></h2>
+<p>30 projects on the NUCLEO-F446RE, from a blinking LED to a complete data acquisition prototype. Choose a level to explore the code, wiring and tests.</p>
+<div class="lab-tools"><a class="under" href="https://github.com/KrishnaKapoor29/embedded-projects">Series on GitHub ↗</a><a class="under" href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/docs/bench.md">Bench guide ↗</a><button hidden id="toggle-labs">Expand all levels</button></div>
+<details class="level" open>
+<summary><span class="level-no">01</span><strong>Beginner</strong><span class="topic">GPIO and timing</span><small>Projects 01–05</small></summary>
+<div class="cards">
+<article class="lab">
+<div class="lab-meta"><b>01</b><small>GPIO · SysTick</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/01-led-blinking-system">LED Blinking System</a></h3>
+<p>Toggle the onboard LED every 500 ms and measure the resulting 1 Hz signal.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/01-led-blinking-system" aria-label="View LED Blinking System on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/01-led-blinking-system/main.c" aria-label="Read LED Blinking System source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>02</b><small>Bitwise logic · GPIO</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/02-led-pattern-generator">LED Pattern Generator</a></h3>
+<p>Move one lit LED across four outputs and reverse direction without repeating the endpoints.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/02-led-pattern-generator" aria-label="View LED Pattern Generator on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/02-led-pattern-generator/main.c" aria-label="Read LED Pattern Generator source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>03</b><small>Digital input · Debounce</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/03-push-button-controlled-led">Push Button Controlled LED</a></h3>
+<p>Filter switch bounce by waiting for four consistent readings before updating the LED.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/03-push-button-controlled-led" aria-label="View Push Button Controlled LED on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/03-push-button-controlled-led/main.c" aria-label="Read Push Button Controlled LED source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>04</b><small>State machines · Timing</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/04-traffic-light-controller">Traffic Light Controller</a></h3>
+<p>Sequence red, green and amber LEDs with a ten-second schedule and test each transition.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/04-traffic-light-controller" aria-label="View Traffic Light Controller on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/04-traffic-light-controller/main.c" aria-label="Read Traffic Light Controller source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>05</b><small>Multiplexing · SysTick</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/05-digital-counter-with-7-segment-display">Digital Counter with 7-Segment Display</a></h3>
+<p>Refresh two digits on a shared segment bus while counting from 00 to 99.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/05-digital-counter-with-7-segment-display" aria-label="View Digital Counter with 7-Segment Display on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/05-digital-counter-with-7-segment-display/main.c" aria-label="Read Digital Counter with 7-Segment Display source">main.c</a></div>
+</article>
+</div></details>
+<details class="level">
+<summary><span class="level-no">02</span><strong>Foundations</strong><span class="topic">Sensors and interfaces</span><small>Projects 06–10</small></summary>
+<div class="cards">
+<article class="lab">
+<div class="lab-meta"><b>06</b><small>ADC · TMP36</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/06-digital-thermometer">Digital Thermometer</a></h3>
+<p>Convert a 12-bit sensor reading to temperature and check the result against a reference.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/06-digital-thermometer" aria-label="View Digital Thermometer on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/06-digital-thermometer/main.c" aria-label="Read Digital Thermometer source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>07</b><small>LCD · 4-bit interface</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/07-lcd-display-interface">LCD Display Interface</a></h3>
+<p>Initialize a 16×2 display and write text and a running counter using four data pins.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/07-lcd-display-interface" aria-label="View LCD Display Interface on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/07-lcd-display-interface/main.c" aria-label="Read LCD Display Interface source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>08</b><small>ADC · Voltage scaling</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/08-digital-voltmeter">Digital Voltmeter</a></h3>
+<p>Calculate the input voltage from a resistor divider and report millivolts over serial.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/08-digital-voltmeter" aria-label="View Digital Voltmeter on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/08-digital-voltmeter/main.c" aria-label="Read Digital Voltmeter source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>09</b><small>Matrix keypad · GPIO</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/09-keypad-password-security-system">Keypad Password Security System</a></h3>
+<p>Scan a 4×4 keypad, compare a demo PIN and pause input after three failed attempts.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/09-keypad-password-security-system" aria-label="View Keypad Password Security System on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/09-keypad-password-security-system/main.c" aria-label="Read Keypad Password Security System source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>10</b><small>PWM · TIM3</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/10-pwm-based-dc-motor-speed-controller">PWM-Based DC Motor Speed Controller</a></h3>
+<p>Translate a potentiometer reading into a 16 kHz motor driver signal with a low-end dead band.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/10-pwm-based-dc-motor-speed-controller" aria-label="View PWM-Based DC Motor Speed Controller on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/10-pwm-based-dc-motor-speed-controller/main.c" aria-label="Read PWM-Based DC Motor Speed Controller source">main.c</a></div>
+</article>
+</div></details>
+<details class="level">
+<summary><span class="level-no">03</span><strong>Intermediate</strong><span class="topic">Buses and storage</span><small>Projects 11–16</small></summary>
+<div class="cards">
+<article class="lab">
+<div class="lab-meta"><b>11</b><small>UART · Parsing</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/11-uart-based-pc-communication">UART-Based PC Communication</a></h3>
+<p>Control an LED from a PC terminal and reject unknown or oversized commands.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/11-uart-based-pc-communication" aria-label="View UART-Based PC Communication on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/11-uart-based-pc-communication/main.c" aria-label="Read UART-Based PC Communication source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>12</b><small>I²C · BH1750</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/12-i2c-sensor-data-acquisition">I2C Sensor Data Acquisition</a></h3>
+<p>Read a digital light sensor, convert two bytes to lux and handle a missing acknowledgement.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/12-i2c-sensor-data-acquisition" aria-label="View I2C Sensor Data Acquisition on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/12-i2c-sensor-data-acquisition/main.c" aria-label="Read I2C Sensor Data Acquisition source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>13</b><small>SPI · NOR flash</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/13-spi-flash-memory-interface">SPI Flash Memory Interface</a></h3>
+<p>Check the chip ID and erased state before writing and reading back a four-byte signature.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/13-spi-flash-memory-interface" aria-label="View SPI Flash Memory Interface on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/13-spi-flash-memory-interface/main.c" aria-label="Read SPI Flash Memory Interface source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>14</b><small>DMA · Filtering</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/14-multi-channel-adc-monitoring">Multi-Channel ADC Monitoring</a></h3>
+<p>Sample two analog channels into memory and smooth each signal independently.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/14-multi-channel-adc-monitoring" aria-label="View Multi-Channel ADC Monitoring on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/14-multi-channel-adc-monitoring/main.c" aria-label="Read Multi-Channel ADC Monitoring source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>15</b><small>SPI · EEPROM</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/15-digital-data-logger">Digital Data Logger</a></h3>
+<p>Store ADC readings in nonvolatile memory and locate the next free slot after reset.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/15-digital-data-logger" aria-label="View Digital Data Logger on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/15-digital-data-logger/main.c" aria-label="Read Digital Data Logger source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>16</b><small>CAN · Message filters</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/16-can-bus-communication-system">CAN Bus Communication System</a></h3>
+<p>Accept one standard frame ID and reject another in loopback or on an isolated two-node bench.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/16-can-bus-communication-system" aria-label="View CAN Bus Communication System on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/16-can-bus-communication-system/main.c" aria-label="Read CAN Bus Communication System source">main.c</a></div>
+</article>
+</div></details>
+<details class="level">
+<summary><span class="level-no">04</span><strong>Advanced</strong><span class="topic">Scheduling and reliability</span><small>Projects 17–22</small></summary>
+<div class="cards">
+<article class="lab">
+<div class="lab-meta"><b>17</b><small>FreeRTOS · Scheduling</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/17-freertos-task-management-system">FreeRTOS Task Management System</a></h3>
+<p>Run an LED heartbeat and a serial status task at different priorities and intervals.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/17-freertos-task-management-system" aria-label="View FreeRTOS Task Management System on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/17-freertos-task-management-system/main.c" aria-label="Read FreeRTOS Task Management System source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>18</b><small>Queues · Synchronization</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/18-freertos-sensor-monitoring-system">FreeRTOS Sensor Monitoring System</a></h3>
+<p>Pass readings through a queue, signal high values and protect the shared console with a mutex.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/18-freertos-sensor-monitoring-system" aria-label="View FreeRTOS Sensor Monitoring System on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/18-freertos-sensor-monitoring-system/main.c" aria-label="Read FreeRTOS Sensor Monitoring System source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>19</b><small>IWDG · WWDG</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/19-watchdog-based-fault-recovery-system">Watchdog-Based Fault Recovery System</a></h3>
+<p>Interrupt watchdog refreshes and inspect reset flags to identify which watchdog restarted the board.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/19-watchdog-based-fault-recovery-system" aria-label="View Watchdog-Based Fault Recovery System on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/19-watchdog-based-fault-recovery-system/main.c" aria-label="Read Watchdog-Based Fault Recovery System source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>20</b><small>UART · Flash · CRC</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/20-bootloader-and-firmware-updater">Bootloader and Firmware Updater</a></h3>
+<p>Stage a test image in RAM and check its vectors and checksum before programming a dedicated flash slot.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/20-bootloader-and-firmware-updater" aria-label="View Bootloader and Firmware Updater on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/20-bootloader-and-firmware-updater/main.c" aria-label="Read Bootloader and Firmware Updater source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>21</b><small>Diagnostics · Ring buffer</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/21-fault-detection-and-diagnostic-system">Fault Detection and Diagnostic System</a></h3>
+<p>Reject transient faults and store the last eight confirmed state changes for serial inspection.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/21-fault-detection-and-diagnostic-system" aria-label="View Fault Detection and Diagnostic System on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/21-fault-detection-and-diagnostic-system/main.c" aria-label="Read Fault Detection and Diagnostic System source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>22</b><small>Binary framing · CRC</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/22-embedded-communication-protocol">Embedded Communication Protocol</a></h3>
+<p>Parse variable-length packets and echo only frames that pass length and checksum checks.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/22-embedded-communication-protocol" aria-label="View Embedded Communication Protocol on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/22-embedded-communication-protocol/main.c" aria-label="Read Embedded Communication Protocol source">main.c</a></div>
+</article>
+</div></details>
+<details class="level">
+<summary><span class="level-no">05</span><strong>Applied</strong><span class="topic">Control and integration</span><small>Projects 23–27</small></summary>
+<div class="cards">
+<article class="lab">
+<div class="lab-meta"><b>23</b><small>DMA · Statistics</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/23-industrial-data-acquisition-system">Industrial Data Acquisition System</a></h3>
+<p>Report minimum, mean and maximum values for two channels over windows of 16 scans.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/23-industrial-data-acquisition-system" aria-label="View Industrial Data Acquisition System on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/23-industrial-data-acquisition-system/main.c" aria-label="Read Industrial Data Acquisition System source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>24</b><small>PID · Simulation</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/24-pid-based-temperature-controller">PID-Based Temperature Controller</a></h3>
+<p>Adjust a simulated thermal plant’s setpoint and inspect how the feedback loop settles.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/24-pid-based-temperature-controller" aria-label="View PID-Based Temperature Controller on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/24-pid-based-temperature-controller/main.c" aria-label="Read PID-Based Temperature Controller source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>25</b><small>PWM · Feedback</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/25-motor-control-and-protection-system">Motor Control and Protection System</a></h3>
+<p>Use speed feedback to adjust duty and latch the output off on a stall or excessive current signal.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/25-motor-control-and-protection-system" aria-label="View Motor Control and Protection System on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/25-motor-control-and-protection-system/main.c" aria-label="Read Motor Control and Protection System source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>26</b><small>RS-485 · Modbus RTU</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/26-modbus-rtu-industrial-controller">Modbus RTU Industrial Controller</a></h3>
+<p>Read and write a single holding register, validate the CRC and return protocol exceptions.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/26-modbus-rtu-industrial-controller" aria-label="View Modbus RTU Industrial Controller on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/26-modbus-rtu-industrial-controller/main.c" aria-label="Read Modbus RTU Industrial Controller source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>27</b><small>Python · Tkinter · UART</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/27-embedded-hmi-and-gui-communication">Embedded HMI and GUI Communication</a></h3>
+<p>Plot live ADC levels on a desktop panel and send LED commands over USB serial, or run a simulation.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/27-embedded-hmi-and-gui-communication" aria-label="View Embedded HMI and GUI Communication on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/27-embedded-hmi-and-gui-communication/main.c" aria-label="Read Embedded HMI and GUI Communication source">main.c</a></div>
+</article>
+</div></details>
+<details class="level">
+<summary><span class="level-no">06</span><strong>Capstones</strong><span class="topic">System design</span><small>Projects 28–30</small></summary>
+<div class="cards">
+<article class="lab">
+<div class="lab-meta"><b>28</b><small>FreeRTOS · CSV logging</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/28-complete-environmental-monitoring-unit">Complete Environmental Monitoring Unit</a></h3>
+<p>Combine temperature and light readings, raise alarm flags and log timestamped records on a PC.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/28-complete-environmental-monitoring-unit" aria-label="View Complete Environmental Monitoring Unit on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/28-complete-environmental-monitoring-unit/main.c" aria-label="Read Complete Environmental Monitoring Unit source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>29</b><small>CAN · Simulation</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/29-automotive-ecu-simulation">Automotive ECU Simulation</a></h3>
+<p>Inject synthetic CAN events to exercise startup, fault lockout and reset without connecting a vehicle.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/29-automotive-ecu-simulation" aria-label="View Automotive ECU Simulation on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/29-automotive-ecu-simulation/main.c" aria-label="Read Automotive ECU Simulation source">main.c</a></div>
+</article>
+<article class="lab">
+<div class="lab-meta"><b>30</b><small>DMA · PWM · Verification</small></div>
+<h3><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/30-complete-industrial-control-and-data-acquisition-unit">Complete Industrial Control and Data Acquisition Unit</a></h3>
+<p>Combine filtered demand, a latched trip and CSV telemetry with a five-requirement bench acceptance plan.</p>
+<div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-projects/tree/main/projects/30-complete-industrial-control-and-data-acquisition-unit" aria-label="View Complete Industrial Control and Data Acquisition Unit on GitHub">View on GitHub ↗</a><a href="https://github.com/KrishnaKapoor29/embedded-projects/blob/main/projects/30-complete-industrial-control-and-data-acquisition-unit/main.c" aria-label="Read Complete Industrial Control and Data Acquisition Unit source">main.c</a></div>
+</article>
+</div></details>
+<p class="note">All 30 projects passed host logic tests and compiled for Cortex-M4. Physical validation is pending. The thermal plant and ECU use simulated inputs.</p>
+</div></section>
+<section id="skills"><div class="wrap split"><div><small>03 &nbsp; / &nbsp; Toolkit</small><h2>Technical skills<span>.</span></h2></div><div>
 <div class="row"><h3>Firmware</h3><p>C, C++, STM32, ARM Cortex-M, ESP32, FreeRTOS</p></div><div class="row"><h3>Interfaces</h3><p>UART, SPI, I²C, CAN, ADC, GPIO, PWM, timers</p></div><div class="row"><h3>Test & automation</h3><p>Python, MQTT, GitHub Actions, GDB, SWD, JTAG</p></div><div class="row"><h3>Lab & development</h3><p>Oscilloscopes, logic analyzers, STM32CubeIDE, Keil, IAR, Git</p></div></div></div></section>
-<section id="experience"><div class="wrap split"><div><small>03 &nbsp; / &nbsp; Background</small><h2>Experience<span>.</span></h2><a class="dark" download href="Krishna-Kapoor-Resume.pdf">Download résumé ↓</a></div><div>
+<section id="experience"><div class="wrap split"><div><small>04 &nbsp; / &nbsp; Background</small><h2>Experience<span>.</span></h2><a class="dark" download href="Krishna-Kapoor-Resume.pdf">Download résumé ↓</a></div><div>
 <div class="row"><small>Aug 2024 – present</small><h3>Senior Embedded Systems Engineer</h3><p>I work on high-frequency data acquisition, comparing captured signals with reference measurements and validating system behavior.</p></div><div class="row"><small>Apr 2022 – Jul 2024</small><h3>Embedded Software Engineer</h3><p>I developed STM32 firmware for control and data acquisition, transferred readings to displays and debugged hardware with oscilloscopes and logic analyzers.</p></div><div class="row"><small>Aug 2021 – Mar 2022</small><h3>Embedded Firmware Developer</h3><p>I built temperature regulation, oil circulation controls and a user interface for an automated commercial fryer.</p></div>
 <div class="row"><small>Education &nbsp; / &nbsp; 2019</small><h3>BE in Electronics &amp; Communication</h3><p>IES College of Technology, Bhopal</p></div></div></div></section>
-<section id="services"><div class="wrap"><small>04 &nbsp; / &nbsp; Freelance services</small><h2>How I can help<span>.</span></h2><div class="cards">
+<section id="services"><div class="wrap"><small>05 &nbsp; / &nbsp; Freelance services</small><h2>How I can help<span>.</span></h2><div class="cards">
 <article><h3>Firmware development</h3><p>Send your board model, sensor datasheet and expected behavior. I can deliver driver code, a demo application and setup notes.</p><a class="under" href="mailto:krishna6342kapoor@gmail.com?subject=Project%20enquiry%20-%20Firmware%20development">Discuss a project ↗</a></article><article><h3>Device integration</h3><p>Share a sample serial capture and the messages your application needs. I can build a Python bridge, MQTT topic map and replay test.</p><a class="under" href="mailto:krishna6342kapoor@gmail.com?subject=Project%20enquiry%20-%20Device%20integration">Discuss a project ↗</a></article><article><h3>Testing & documentation</h3><p>Send a reproducible failure or an interface specification. I can turn it into automated checks, a bench procedure and a handover report.</p><a class="under" href="mailto:krishna6342kapoor@gmail.com?subject=Project%20enquiry%20-%20Testing%20%26%20documentation">Discuss a project ↗</a></article></div></div></section>
-</main><footer id="contact"><div class="wrap"><small>05 &nbsp; / &nbsp; Contact • Bengaluru, India</small><h2>Let’s work together<span>.</span></h2>
+</main><footer id="contact"><div class="wrap"><small>06 &nbsp; / &nbsp; Contact • Bengaluru, India</small><h2>Let’s work together<span>.</span></h2>
 <p>Hiring for an embedded role? Send the job description. For freelance work, tell me about your hardware, timeline and the problem you want to solve.</p>
 <a class="email" href="mailto:krishna6342kapoor@gmail.com">krishna6342kapoor@gmail.com ↗</a>
 <div class="links"><a href="https://github.com/KrishnaKapoor29">GitHub ↗</a><a href="https://www.linkedin.com/in/krishnakapoor290395">LinkedIn ↗</a><a href="Krishna-Kapoor-Resume.pdf">Résumé ↗</a><a href="#top">Back to top ↑</a></div></div></footer>
@@ -39,4 +251,17 @@ filters.addEventListener('click',event=>{
  for(const b of filters.children)b.setAttribute('aria-pressed',String(b===button));
  for(const card of document.querySelectorAll('[data-type]'))card.hidden=button.textContent!=='All' && card.dataset.type!==button.textContent;
 });
+const levels = [...document.querySelectorAll('#embedded-projects details')];
+const toggleLabs = document.querySelector('#toggle-labs');
+function syncLevels(){
+  toggleLabs.textContent = levels.every(level=>level.open) ? 'Collapse all levels' : 'Expand all levels';
+}
+toggleLabs.hidden = false;
+toggleLabs.addEventListener('click',()=>{
+  const expand = levels.some(level=>!level.open);
+  levels.forEach(level=>level.open=expand);
+  syncLevels();
+});
+levels.forEach(level=>level.addEventListener('toggle',syncLevels));
+syncLevels();
 </script></body></html>
