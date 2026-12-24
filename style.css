@@ -90,3 +90,43 @@ nav{flex-wrap:wrap;gap:15px}.nav{order:3;width:100%;justify-content:space-betwee
 .lab-tools button{margin:0}
 #embedded-projects h2+p{font-size:16px}
 }
+#github{background:#0b2625;color:#f3faf5;--mint:#8cf1c4;--edge:#33504d}
+.gh-jump{display:inline-block;margin-top:18px;font-size:15px;text-decoration:underline;text-underline-offset:5px}
+#github small,#github a,#gh-day{color:var(--mint)}
+#github a:hover{color:white;text-decoration:underline;text-underline-offset:5px}
+.gh-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+#github h2{margin:12px 0 0}
+.gh-profile{padding:11px 18px;border:1px solid #649587;border-radius:7px}
+.gh-stats,.gh-charts,.gh-actions{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gh-stats{grid-template-columns:repeat(4,1fr);border-block:1px solid var(--edge);padding:28px 0;margin:32px 0}
+.gh-stats div{display:flex;flex-direction:column-reverse;justify-content:end}
+.gh-stats dd{margin:0;font-size:clamp(32px,4vw,52px);letter-spacing:-.05em;font-weight:700;line-height:1.2}
+.gh-stats dt,#github p,.gh-note,#github time{font-size:14px;color:#b3cfc9}
+.gh-charts>div,.gh-year,.gh-actions>div{border:1px solid var(--edge);border-radius:14px;padding:clamp(16px,2.5vw,32px);background:#102f2e}
+#github p{margin:6px 0 22px}
+.gh-strip{display:flex;height:13px;border-radius:5px;overflow:hidden}
+.gh-key{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;list-style:none;margin:18px 0 0;padding:0;font-size:15px}
+.gh-key li{display:flex;align-items:center;gap:8px}
+.gh-key i{width:10px;height:10px;border-radius:50%}
+.gh-key b{margin-left:auto;color:#c1ddd5;font:14px monospace}
+.gh-weeks{display:flex;align-items:end;height:124px;gap:2%;background:repeating-linear-gradient(0deg,var(--edge) 0 1px,transparent 1px 32px)}
+.gh-weeks div{flex:1;position:relative;border-radius:4px 4px 0 0;background:var(--mint);min-height:4px}
+.gh-weeks b{position:absolute;bottom:100%;width:100%;text-align:center;font:14px/1.8 monospace}
+.gh-year{margin-top:16px}
+.gh-map svg{display:block;width:100%;height:auto}
+#gh-day{font:15px/1.6 monospace}
+.gh-year input{width:100%;margin:0;accent-color:var(--mint);cursor:pointer;min-height:24px}
+.gh-note{padding:16px 0 30px}
+.gh-actions h3{margin:12px 0 16px}
+.gh-actions a{display:inline-block;margin-right:20px;line-height:2}
+@media(max-width:800px){
+.gh-charts,.gh-actions,.gh-stats{grid-template-columns:1fr 1fr}
+.gh-charts,.gh-actions{grid-template-columns:1fr}
+.gh-key{gap:10px;font-size:14px}
+.gh-key b{font-size:12px}
+.gh-key li{gap:5px}
+.gh-map svg{height:155px}
+.gh-profile{margin-top:8px}
+}
+@media(max-width:380px){.gh-key{grid-template-columns:1fr}.gh-stats dt{font-size:13px}}
+.gh-map g{stroke:#112e2c;stroke-width:1.15;cursor:crosshair}.gh-map g[style]{stroke-width:2.5}

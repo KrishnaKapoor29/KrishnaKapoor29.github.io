@@ -4,11 +4,11 @@
 <meta name="description" content="STM32 firmware, connected sensors and Python test automation. Explore Krishna Kapoor’s projects, résumé and freelance engineering services.">
 <link rel="canonical" href="https://krishnakapoor29.github.io/"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head>
 <body id="top"><header><nav><a class="brand" href="#top"><img src="icon.svg" alt="" width="34" height="34">Krishna Kapoor</a>
-<div class="nav"><a href="#projects">Projects</a><a href="#embedded-projects">Embedded Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#services">Services</a></div><a class="dark" href="#contact">Get in touch ↗</a></nav></header>
+<div class="nav"><a href="#projects">Projects</a><a href="#embedded-projects">STM32 labs</a><a href="#github">GitHub</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#services">Services</a></div><a class="dark" href="#contact">Get in touch ↗</a></nav></header>
 <main><div class="hero wrap"><div><small class="available">Open to roles &amp; freelance work</small>
 <h1>Krishna<br>Kapoor<span>.</span></h1><h2>Embedded Systems Engineer</h2>
-<p>I build STM32 firmware, connect sensors to MQTT and write Python tools to find faults in hardware data.</p>
-<div class="buttons"><a class="dark" href="#projects">Explore projects ↓</a><a class="outline" href="Krishna-Kapoor-Resume.pdf">View résumé ↗</a></div></div>
+<p>I build firmware for STM32 and ESP32 devices, connect sensors to MQTT and automate hardware tests with Python.</p>
+<div class="buttons"><a class="dark" href="#projects">Explore projects ↓</a><a class="outline" href="Krishna-Kapoor-Resume.pdf">View résumé ↗</a></div><a class="gh-jump" href="#github">See GitHub activity ↓</a></div>
 <figure><img src="board.svg" width="580" height="500" alt="Illustration of a development board with an STM32 microcontroller and peripheral pins"><figcaption>FIG. 01 &nbsp; / &nbsp; STM32 DEVELOPMENT BOARD</figcaption></figure></div>
 <section id="projects"><div class="wrap"><small>01 &nbsp; / &nbsp; Engineering portfolio</small><div class="line"><h2>Projects<span>.</span></h2><div id="filters" hidden><button aria-pressed="true">All</button><button aria-pressed="false">Firmware</button><button aria-pressed="false">IoT</button><button aria-pressed="false">Automation</button></div></div>
 <div class="cards"><article data-type="Firmware"><small>01 &nbsp; / &nbsp; C · C++ · Python</small><h3><a href="https://github.com/KrishnaKapoor29/firmware-telemetry-lab">STM32 telemetry lab ↗</a></h3><p>Is 40°C a real temperature spike or a damaged packet? Replay a sensor capture to see checksum failures and unusual readings handled separately.</p><div class="links"><a href="https://github.com/KrishnaKapoor29/firmware-telemetry-lab">Source code</a><a href="https://github.com/KrishnaKapoor29/firmware-telemetry-lab/blob/main/docs/protocol.md">Protocol specification</a></div></article>
@@ -19,6 +19,36 @@
 <article data-type="Automation"><small>06 &nbsp; / &nbsp; Python · Documentation</small><h3><a href="https://github.com/KrishnaKapoor29/embedded-validation-handbook">Validation handbook ↗</a></h3><p>Trace firmware requirements to bench procedures and executable checks. A missing test phase fails the run even when every recorded value is valid.</p><div class="links"><a href="https://github.com/KrishnaKapoor29/embedded-validation-handbook">Source code</a><a href="https://github.com/KrishnaKapoor29/embedded-validation-handbook/blob/main/docs/acceptance.md">Acceptance procedure</a></div></article></div>
 <p class="note">These projects use synthetic captures, host tests and firmware builds. The MQTT test runs against a local broker in CI. Physical board validation is pending.</p>
 <a class="under" href="https://github.com/KrishnaKapoor29?tab=repositories">All GitHub repositories ↗</a></div></section>
+<section id="github" aria-labelledby="gh-title">
+ <div class="wrap">
+  <div class="gh-head">
+   <div><small>Open source &nbsp; / &nbsp; @KrishnaKapoor29</small>
+    <h2 id="gh-title">GitHub activity<span>.</span></h2></div>
+   <a href="https://github.com/KrishnaKapoor29" class="gh-profile">View GitHub profile ↗</a>
+  </div>
+  <div id="gh-data" hidden>
+   <dl class="gh-stats"></dl>
+   <div class="gh-charts">
+    <div><h3>Languages</h3><p>By code size in public repositories, excluding forks</p>
+     <div class="gh-strip"></div><ul class="gh-key"></ul></div>
+    <div><h3>Weekly activity</h3><p id="gh-recent"></p>
+     <div class="gh-weeks"></div></div>
+   </div>
+   <div class="gh-year">
+    <div class="gh-head"><h3>Contribution calendar</h3><output id="gh-day"></output></div>
+    <div class="gh-map"><svg viewBox="0 0 1090 230" role="img" aria-label="A year of daily contributions. Taller columns indicate more contributions."></svg></div>
+    <input type="range" min="0" aria-label="Explore contributions by day" aria-describedby="gh-day">
+    <div class="gh-head"><time id="gh-start"></time><time id="gh-end"></time></div>
+   </div>
+  </div>
+  <div class="gh-head gh-note"><div id="gh-sync">Open the GitHub profile for the latest statistics.</div><a href="https://github.com/KrishnaKapoor29/KrishnaKapoor29/actions/workflows/profile.yml">Refresh history ↗</a></div>
+  <div class="gh-actions">
+   <div><small>For recruiters</small><h3>Review my engineering work</h3><a href="Krishna-Kapoor-Resume.pdf">View résumé ↗</a><a href="#experience">Experience ↓</a></div>
+   <div><small>For clients</small><h3>Need help with a device?</h3><a href="mailto:krishna6342kapoor@gmail.com?subject=Embedded%20project%20enquiry">Discuss a project ↗</a><a href="#services">Services ↓</a></div>
+  </div>
+ </div>
+</section>
+<script src="activity.js" defer></script>
 <section id="embedded-projects" aria-labelledby="embedded-title">
 <div class="wrap">
 <small>02 &nbsp; / &nbsp; STM32 learning series</small>
